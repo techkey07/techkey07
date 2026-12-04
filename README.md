@@ -50,21 +50,24 @@ I'm passionate about exploring different areas of computer science, building pra
 
 ## 💡 Featured Projects
 
-### 🏥 Swasthya Queue
-An AI-powered healthcare triage and referral platform designed to improve access to primary healthcare, particularly in rural areas.
+### 🏥AI-Powered Smart Campus Healthcare Platform
 
-- Uses XGBoost for patient severity classification.
-- Supports Web Kiosk, WhatsApp/SMS, and USSD-based access concepts.
-- Includes doctor dashboards and referral assistance.
-- Built using HTML, CSS, JavaScript, Python, and Leaflet.
+Developed an integrated campus healthcare ecosystem connecting students, doctors, administrators, and emergency responders through dedicated dashboards and healthcare workflows.
+
+Implemented AI-driven symptom assessment, XGBoost-based severity classification, hostel-level disease surveillance, and outbreak forecasting.
+
+Built real-time emergency coordination with ambulance tracking, appointment management, pharmacy workflows, and role-based access control.
+
+Tech Stack: React, TypeScript, Node.js, Express, Python, FastAPI, PostgreSQL, Prisma, XGBoost, Scikit-learn, Socket.IO, Leaflet.
 
 
-### 📑 Tender Lens
-An AI-based tender analysis project designed to simplify the evaluation of government tenders.
+**Tender Lens | AI-Powered Government Tender Analysis & Evaluation Platform**
 
-- Analyzes tender documents.
-- Helps evaluate tender requirements and eligibility criteria.
-- Explores GeM-related evaluation workflows.
+- Developed an AI-powered platform to automate the analysis and evaluation of lengthy government tender documents, reducing reliance on manual review.
+- Implemented document intelligence workflows to extract key requirements, eligibility criteria, compliance conditions, and contractual terms.
+- Designed a weightage-based scoring mechanism to evaluate tender suitability and generate structured, transparent assessment results for informed decision-making.
+
+**Tech Stack:** Python, Generative AI, LLMs, NLP, LangChain, PyMuPDF, PDFPlumber, Pandas, NumPy, FastAPI, Streamlit, SHA-256
 
 ### ⚙️ eSim Automated Tool Manager
 A Python-based project developed as part of the eSim Semester Long Internship screening task.
