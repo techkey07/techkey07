@@ -50,68 +50,92 @@ I'm passionate about exploring different areas of computer science, building pra
 
 ## 💡 Featured Projects
 
-### 🏥AI-Powered Smart Campus Healthcare Platform
+I enjoy building technology that solves practical problems, particularly at the intersection of **Artificial Intelligence, Machine Learning, and Full-Stack Development**. Here are some projects I've worked on:
 
-Developed an integrated campus healthcare ecosystem connecting students, doctors, administrators, and emergency responders through dedicated dashboards and healthcare workflows.
+### 🏥 V-Health — AI-Powered Smart Campus Healthcare Platform
 
-Implemented AI-driven symptom assessment, XGBoost-based severity classification, hostel-level disease surveillance, and outbreak forecasting.
+An integrated smart healthcare ecosystem designed to improve campus healthcare operations, student wellness monitoring, and emergency response.
 
-Built real-time emergency coordination with ambulance tracking, appointment management, pharmacy workflows, and role-based access control.
+- 🧠 **AI-Powered Health Assessment:** Implemented intelligent symptom assessment and XGBoost-based patient severity classification to support healthcare triage.
+- 📊 **Disease Surveillance:** Developed hostel-level disease monitoring and outbreak forecasting to identify potential health trends across campus.
+- 🚑 **Emergency Response:** Built real-time emergency coordination with ambulance tracking and live updates.
+- 🏥 **Healthcare Management:** Integrated appointment scheduling, pharmacy workflows, and dedicated dashboards with role-based access control.
 
-Tech Stack: React, TypeScript, Node.js, Express, Python, FastAPI, PostgreSQL, Prisma, XGBoost, Scikit-learn, Socket.IO, Leaflet.
-
-
-**Tender Lens | AI-Powered Government Tender Analysis & Evaluation Platform**
-
-- Developed an AI-powered platform to automate the analysis and evaluation of lengthy government tender documents, reducing reliance on manual review.
-- Implemented document intelligence workflows to extract key requirements, eligibility criteria, compliance conditions, and contractual terms.
-- Designed a weightage-based scoring mechanism to evaluate tender suitability and generate structured, transparent assessment results for informed decision-making.
-
-**Tech Stack:** Python, Generative AI, LLMs, NLP, LangChain, PyMuPDF, PDFPlumber, Pandas, NumPy, FastAPI, Streamlit, SHA-256
-
-**eSim Automated Tool Manager | Cross-Platform EDA Toolchain Automation**
-
-- Developed a Python-based desktop application to automate the installation, configuration, dependency checking, and management of external EDA tools required by eSim (FOSSEE, IIT Bombay).
-- Implemented cross-platform system scanning, semantic version validation, and compatibility checks for tools including Ngspice, KiCad, GHDL, Verilator, and OpenModelica.
-- Engineered a safe automated repair system with configuration backups, diagnostic explanations, dry-run execution, and post-repair verification to improve reliability and simplify troubleshooting.
-
-**Tech Stack:** Python, CustomTkinter, Pytest, Subprocess Automation, JSON, REST/HTTP Requests, Semantic Versioning, Git, GitHub.
+**Tech Stack:**  
+`React` `TypeScript` `Node.js` `Express` `Python` `FastAPI` `PostgreSQL` `Prisma` `XGBoost` `Scikit-learn` `Socket.IO` `Leaflet`
 
 ---
 
-## 💼 Experience
+### 🔍 Tender Lens — AI-Powered Government Tender Analysis & Evaluation
 
-**Summer Intern – Tech Contect Services Pvt. Ltd.**  
+An AI-driven document intelligence platform designed to simplify the analysis and evaluation of lengthy government tender documents.
+
+- 📄 **Intelligent Document Processing:** Automated extraction of key requirements, eligibility conditions, compliance criteria, and contractual terms.
+- 🤖 **AI-Assisted Analysis:** Applied LLM and NLP-based workflows to interpret complex tender information and convert it into structured insights.
+- ⚖️ **Weighted Evaluation Engine:** Designed a weightage-based scoring mechanism to assess tender suitability and support consistent evaluation.
+- 📈 **Structured Insights:** Presents key findings and assessment results in an organized format to support faster, more informed decision-making.
+
+**Tech Stack:**  
+`Python` `Generative AI` `LLMs` `NLP` `LangChain` `PyMuPDF` `PDFPlumber` `Pandas` `NumPy` `FastAPI` `Streamlit` `SHA-256`
+
+---
+
+### ⚙️ eSim Automated Tool Manager — Cross-Platform EDA Toolchain Automation
+
+A Python-based desktop application developed for the **eSim Semester Long Internship Screening Task (Autumn 2026)**, focused on simplifying the installation, configuration, and maintenance of EDA tools used by eSim (FOSSEE, IIT Bombay).
+
+- 🖥️ **System Intelligence:** Built cross-platform system scanning to detect installed tools, dependencies, versions, and configuration issues.
+- 🔧 **Toolchain Management:** Implemented installation and compatibility checks for Ngspice, KiCad, GHDL, Verilator, and OpenModelica.
+- 🛡️ **Safe Automated Repair:** Designed a repair workflow with configuration backups, dry-run execution, user confirmation, and post-repair verification.
+- 📋 **Diagnostic Reporting:** Added beginner-friendly error explanations and structured diagnostic reports to simplify troubleshooting.
+
+**Tech Stack:**  
+`Python` `CustomTkinter` `Pytest` `Subprocess Automation` `JSON` `HTTP Requests` `Semantic Versioning` `Git` `GitHub`
+
+---
+
+## 💼 Professional Experience
+
+### Summer Intern — Tech Contect Services Pvt. Ltd.
 *April 2026 – May 2026*
 
-- Worked on Audio-Visual (AV) troubleshooting and maintenance.
-- Assisted with AV system design using AutoCAD.
-- Worked on technical drawings, layouts, and issue resolution.
-- Gained exposure to large-scale, compliance-driven projects.
+- Worked on Audio-Visual (AV) system troubleshooting, maintenance, and technical issue resolution.
+- Assisted in AV system design and layout planning using **AutoCAD**.
+- Contributed to technical drawings, layout modifications, and AV-related design tasks.
+- Gained practical exposure to large-scale projects involving government organizations and compliance-driven technical environments.
+
+**Key Skills:** `AutoCAD` `AV Systems` `Technical Documentation` `Troubleshooting` `System Design`
 
 ---
 
-## 📚 Currently Learning
+## 🌱 Currently Exploring & Learning
 
-- Data Structures and Algorithms.
-- Python and its libraries.
-- Artificial Intelligence and Machine Learning.
-- MERN Stack and Full-Stack Web Development.
-- Software Development and Collaborative Git Workflows.
+I'm continuously strengthening my technical foundation and exploring technologies that help me build better software.
 
----
-
-## 🎯 My Goals
-
-- Build a strong foundation in computer science.
-- Develop meaningful projects with real-world applications.
-- Explore different domains within software development.
-- Contribute to open-source projects.
-- Collaborate with developers and learn through practical experience.
+- 💻 **Programming:** Python, C++, JavaScript
+- 🧩 **Computer Science Fundamentals:** Data Structures & Algorithms, Problem Solving
+- 🤖 **AI & Machine Learning:** Machine Learning concepts, AI applications, Python libraries
+- 🌐 **Full-Stack Development:** MERN Stack, APIs, Database Management
+- 🔗 **Developer Workflow:** Git, GitHub, Version Control, Collaborative Development
 
 ---
 
+## 🎯 Goals & Aspirations
 
+- 🚀 Build impactful software that addresses real-world challenges.
+- 🧠 Strengthen my foundations in computer science, algorithms, and problem-solving.
+- 🤖 Explore practical applications of AI and Machine Learning.
+- 🌍 Contribute to meaningful open-source projects and developer communities.
+- 🤝 Collaborate with passionate developers, learn from real-world experiences, and grow as an engineer.
+- 📈 Continuously experiment, build, improve, and turn ideas into working solutions.
+
+---
+
+## 💬 A Little About My Approach
+
+> **Learn continuously. Build fearlessly. Solve meaningfully.**
+
+I believe the best way to learn technology is by building with it. Every project is an opportunity to experiment, solve problems, understand systems better, and create something useful.
 
 ## 📊 GitHub Statistics
 
