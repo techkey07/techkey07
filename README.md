@@ -69,13 +69,13 @@ Tech Stack: React, TypeScript, Node.js, Express, Python, FastAPI, PostgreSQL, Pr
 
 **Tech Stack:** Python, Generative AI, LLMs, NLP, LangChain, PyMuPDF, PDFPlumber, Pandas, NumPy, FastAPI, Streamlit, SHA-256
 
-### ⚙️ eSim Automated Tool Manager
-A Python-based project developed as part of the eSim Semester Long Internship screening task.
+**eSim Automated Tool Manager | Cross-Platform EDA Toolchain Automation**
 
-- Automates external tool management.
-- Includes dependency checking and system scanning.
-- Supports installation, configuration, and repair workflows.
-- Designed with beginner-friendly error messages and compatibility checks.
+- Developed a Python-based desktop application to automate the installation, configuration, dependency checking, and management of external EDA tools required by eSim (FOSSEE, IIT Bombay).
+- Implemented cross-platform system scanning, semantic version validation, and compatibility checks for tools including Ngspice, KiCad, GHDL, Verilator, and OpenModelica.
+- Engineered a safe automated repair system with configuration backups, diagnostic explanations, dry-run execution, and post-repair verification to improve reliability and simplify troubleshooting.
+
+**Tech Stack:** Python, CustomTkinter, Pytest, Subprocess Automation, JSON, REST/HTTP Requests, Semantic Versioning, Git, GitHub.
 
 ---
 
