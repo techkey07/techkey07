@@ -108,11 +108,12 @@ A Python-based project developed as part of the eSim Semester Long Internship sc
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=techkey07&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techkey07&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=techkey07&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=techkey07&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 
